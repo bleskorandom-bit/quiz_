@@ -1,0 +1,2 @@
+# quiz_
+Axborot xavfsizligi
